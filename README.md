@@ -53,7 +53,7 @@ Author: Dan Kennedy, xAIDRA Pty Ltd — <https://www.threatpursuit.com>
 
 ```toml
 [dependencies]
-usrp-b2xx = { path = "../usrp-b2xx" }
+usrp-b2xx = { git = "https://github.com/xaidra/usrp-b2xx" }
 tokio = { version = "1.40", features = ["rt-multi-thread", "macros"] }
 ```
 
