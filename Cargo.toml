@@ -1,0 +1,16 @@
+[package]
+name = "usrp-b2xx"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+nusb = "0.1.10"
+tokio = { version = "1.40", features = ["rt-multi-thread", "macros", "sync", "time"] }
+num-complex = "0.4.6"
+bytemuck = "1.18"
+thiserror = "1.0"
+tracing = "0.1"
+
+[features]
+hw-tests = []   # hardware-in-the-loop acceptance tests; off by default so CI is green with no device
